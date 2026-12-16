@@ -1,8 +1,6 @@
 <div align="center">
 
-<img src="https://html2app.dev/images/logo-512x512.png" alt="html2app logo" width="120" height="120" />
-
-# html2app
+<img src="https://html2app.dev/images/logos/html2app-logo-square.svg" alt="html2app logo" width="160" height="160" />
 
 **Turn your HTML5 game or web app into a native Android app.**
 
